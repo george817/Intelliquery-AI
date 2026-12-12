@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pydantic
+pydantic-settings
+python-dotenv
+sqlglot
+pytest
+httpx
+
+
+POSTGRES_DB=intellquery
+POSTGRES_USER=intellquery_admin
+POSTGRES_PASSWORD=24155607
+
+DATABASE_URL=postgresql+psycopg://intellquery_admin:24155607@localhost:5432/intellquery
